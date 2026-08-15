@@ -16,13 +16,26 @@ Você pode acessar e interagir com o Caderno Temático original diretamente no G
 ---
 
 ## 📚 Curadoria de Fontes
-Para alimentar a Inteligência Artificial com um contexto rico e preciso, o caderno foi estruturado com impressionantes **183 fontes**, categorizadas por áreas de conhecimento:
+Para alimentar a Inteligência Artificial com um contexto rico e preciso, o caderno foi estruturado com diversas fontes qualificadas, categorizadas por áreas de conhecimento:
 
-* **Linguagem Python & SQL:** Documentações e guias de sintaxe e manipulação de bancos de dados.
-* **Análise e Ciência de Dados:** Artigos e materiais sobre modelagem e extração de insights.
-* **Ferramentas de BI:** Guias de Excel e Power BI para visualização de dados.
-* **Estatística & Engenharia de Dados:** Fundamentos matemáticos e estruturação de pipelines.
-* **Automação & Processos:** Manuais sobre eficiência operacional e integração de sistemas (ERP).
+* **Linguagem Python & SQL:**
+  * [Fundamentos de Linguagem Python para Análise de Dados (Data Science Academy)](https://blog.dsacademy.com.br/fundamentos-de-linguagem-python-para-analise-de-dados-e-data_science/)
+  * [SQL - Visão Geral (Wikipedia)](https://en.wikipedia.org/wiki/SQL)
+
+* **Análise e Ciência de Dados:**
+  * [Análise de Dados: Começo, Meio e Roadmap Definitivo (Artigo DIO)](https://www.dio.me/articles/analise-de-dados-comeco-meio-e-roadmap-definitivo-para-carreira-de-dados-87f76d01f46b)
+  * [Estatística e Ciência de Dados.pdf](https://github.com/user-attachments/files/31090281/Estatistica.e.Ciencia.de.Dados.pdf)
+
+
+* **Ferramentas de BI:**
+  * [O que é o Power BI? (Documentação Oficial Microsoft)](https://learn.microsoft.com/pt-br/power-bi/fundamentals/power-bi-overview)
+
+* **Estatística & Engenharia de Dados:**
+  * [Engenharia de Dados (Wikipedia)](https://pt.wikipedia.org/wiki/Engenharia_de_dados)
+  * [Curso de Estatística: Probabilidade e Amostragem (Alura)](https://www.alura.com.br/conteudo/estatistica-probabilidade-e-amostragem)
+
+* **Automação & Processos:**
+  * [Automação Robótica de Processos - RPA (Wikipedia)](https://pt.wikipedia.org/wiki/Automa%C3%A7%C3%A3o_rob%C3%B3tica_de_processos)
 
 ---
 
